@@ -7,11 +7,89 @@
 
 <img src="https://github.com/XFTY/QX_wiki/blob/master/images/Minecraft%E5%9F%BA%E7%A1%80/02-y-1.png" height=400>
 
-2.点击Assets，展开下载列表
+2.点击Assets，展开下载列表  
 3.下载对应版本。
 - Windows用户：下载以.exe或.jar为后缀的文件(不是.sha1)
-  > 大部分的电脑运行的都是Windows操作系统。
+  - 大部分的电脑运行的都是Windows操作系统。
+
 - MacOS用户：下载以.jar为后缀的文件
-  > 检查一下电脑，如果有苹果logo的就是苹果电脑。(大废话)
+  - 检查一下电脑，如果有苹果logo的就是苹果电脑。(大废话)
+
 - Linux用户：...
-  > 都玩Linux了，这个不会不知道吧？(实际上是我不想写了)
+  - 都玩Linux了，这个不会不知道吧？(实际上是我不想写了)
+
+## 配置Java环境
+> 下载好了，是不是急忙就双击了？结果你发现根本跑不起来......  
+
+那是因为你没有配置Java环境！  
+接下来，我们将开始配置Java环境。  
+
+>由于MC1.17以后，Java版本必须满足Java17才能启动，因此，我们需要更具你的游玩需要，选择对应的Java版本
+
+> 如果你不知道想玩哪一个MC版本，可以先下载Java17
+
+### Windows用户
+- [下载Java8 (需选择下载类型)](https://www.java.com/zh-CN/download/manual.jsp)
+- [下载Java17 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
+### MacOS(OSX)用户
+- [下载Java8 (需选择下载类型并往下扒拉一下网页)](https://www.java.com/zh-CN/download/manual.jsp)
+- [下载Java17 M1及后续版本芯片 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_macos-aarch64_bin.dmg)
+- [下载Java17 Intel芯片 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_macos-x64_bin.dmg)
+### Linux用户
+- Debian及衍生的Linux发行版:  
+
+Java8
+```bash
+    # 在root账户中运行！
+    apt update
+    apt upgrade
+    apt install openjdk-8-jdk-headless
+```
+Java17
+```bash
+    # 在root账户中运行！
+    apt update
+    apt upgrade
+    apt install openjdk-17-jdk-headless
+```
+### 所有操作系统用户
+> 这里是为了判断Java是否安装好了，如果觉得太麻烦可以不用判断  
+
+我们将确认Java是否安装到位：  
+- Windows用户: win+R 输入 `cmd`  
+- MacOS用户: 在Dock栏中依次点击 `启动台->实用工具->终端`
+- Linux用户: 打开终端
+
+在打开的终端中
+输入：
+```bash
+    java -version
+```
+查看安装是否到位。  
+一般情况下，你会看到输出：
+```bash
+    openjdk version "17.0.8" 2023-07-18 #视Java版本而定
+    OpenJDK Runtime Environment (build 17.0.8+7-Ubuntu-122.04) #视Java版本、系统版本而定
+    OpenJDK 64-Bit Server VM (build 17.0.8+7-Ubuntu-122.04, mixed mode, sharing) #视Java版本、设置而定
+```
+证明安装完成。
+## 启动HMCL
+双击HMCL文件。  
+`如果安装成功，你会看到如下界面`  
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/Minecraft%E5%9F%BA%E7%A1%80/02-y-2.png" height=500>
+## 创建离线账户
+点击`没有游戏账户`，在点击`离线账户`。  
+输入用户名。  
+离线账户注册成功。
+## 下载游戏版本
+点击`没有游戏版本`，点击`安装新的游戏版本`并选择你想要的游戏版本。   
+ > 如果你不知道想玩哪个版本，无脑选最新版本
+
+接下来，上面的东西无需理会，直接点击`安装`。  
+等待mc安装完成。
+
+`安装完成后，如果配置正确，返回HMCL主界面时应该看到如下画面`
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/Minecraft%E5%9F%BA%E7%A1%80/02-y-3.png" height=500>
+## 启动游戏
+点击`启动游戏`即可完成对mc的最后配置。  
+恭喜你，成功安装了Minecraft!
