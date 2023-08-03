@@ -1,6 +1,6 @@
 # QX 服务器游玩教程
 ## 快速入门
-* [认识Minecraft]()
+* [认识Minecraft](https://github.com/XFTY/QX_wiki/wiki/%E8%AE%A4%E8%AF%86Minecraft)
 * [Minecraft基础]()
 ## 开始加入服务器
 * [初识Minecraft多人线上游戏服务]()
