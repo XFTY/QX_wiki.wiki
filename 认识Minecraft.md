@@ -5,7 +5,7 @@ Minecraft目前被分为了3个版本：
 - Java版  
   由Java编程语言编写而成，从游戏发售到现在，Java版本一直存在，可以说是MC的“根”。  
   ![01-1](https://github.com/XFTY/QX_wiki/blob/master/images/%E5%88%9D%E5%A7%8BMinecraft/01-1.jfif)  
-  Java版本的Minecraft支持在Windows、MacOS和Linux上运行，截至2023/8/3日，Java版更新至1.20.1。  
+  Java版本的Minecraft支持在Windows、MacOS和Linux上运行，截至2023/8/3，Java版更新至1.20.1。  
 
 - 基岩版  
   原先叫做“便携版”，由于Java平台限制，我的世界无法再便携设备上运行，于是Mojang使用C++重新编写Minecraft。  
