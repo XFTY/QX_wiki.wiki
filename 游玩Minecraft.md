@@ -62,4 +62,45 @@ mc里真的会饿死！
 
 - 左上角，四个有图案的格子是放置盔甲的，盔甲详情请查看[文章](https://minecraft.fandom.com/zh/wiki/%E7%9B%94%E7%94%B2)  
 - 稍稍右侧是模拟人物穿上盔甲时的状态。
-- 在右侧是一个2x2的“小型工作台”，可以合成工作台以合成3x3的物品，合成表请查看[文章(由mccome.com提供)](https://www.mccome.com/jc/craftting-guide.html)
+- 在右侧是一个2x2的“小型工作台”，可以合成工作台以合成3x3的物品，合成表请查看[文章(由mccome.com提供)](https://www.mccome.com/jc/craftting-guide.html)  
+- 那本绿油油的书便是`知识之书`，用于快速合成 (这本书在基岩版很有帮助，但是在Java版，只要你记住了主要的合成配方，这本书就是 “装饰品” )
+- 下面27+9格便是`玩家背包`，用于存储被你挖掘和杀死的方块和实体。
+### 极限模式
+极限模式相较于生存模式，难度锁定在困难，无法作弊，且只有一条命。
+
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/%E6%B8%B8%E7%8E%A9Minecraft/03-7.png" height=400>
+
+如果玩家死亡，将无法复活，较高版本的MC可以进入旁观者模式查看你的“遗作”
+
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/%E6%B8%B8%E7%8E%A9Minecraft/03-8.png" height=400>
+
+在较低版本的Minecraft中，你只能`删除世界`
+
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/%E6%B8%B8%E7%8E%A9Minecraft/880d3f1333d7db7fa937a16846f12aa774f5f1d8.jpg%40!web-article-pic.webp" height=400>
+
+当然，你可以利用“MC的特性”复活极限模式的玩家。
+1. 先不要返回标题页面，点击`旁观世界`
+2. 按下Esc键，选择`对局域网开放`
+3. 确保`作弊`打开，并点击`创建局域网世界`
+4. 输入以下内容，切换回`生存模式`
+```
+    /gamemode survival
+```
+
+此时你会发现你“复活”了。(白伤心一场)
+### 创造模式
+在创造模式，你可以自由飞行，不用担心你会摔死或饿死，因为根本就没有生命值和饥饿值这种东西......
+
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/%E6%B8%B8%E7%8E%A9Minecraft/03-10.png" height=400>
+
+也就是说，除非你掉出这个世界，不然怎样也死不了。  
+`能直接杀死创造模式的只有指令和虚空了`  
+同时，`E`键菜单也与生存和极限模式很不一样。
+
+<img src="https://github.com/XFTY/QX_wiki/blob/master/images/%E6%B8%B8%E7%8E%A9Minecraft/03-11.png" height=400>
+
+
+上一页：Minecraft基础   
+下一页：Minecraft官方帮助  
+|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/Minecraft%E5%9F%BA%E7%A1%80)|认识Minecraft|[下一页->]()|
+|:---|---|---:|
