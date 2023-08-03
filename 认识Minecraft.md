@@ -27,5 +27,5 @@ Minecraft目前被分为了3个版本：
 
 上一页：已是首页  
 下一页：Minecraft基础  
-|<-上一页|认识Minecraft|下一页->|
+|<-上一页|认识Minecraft|[下一页->](https://github.com/XFTY/QX_wiki/wiki/Minecraft%E5%9F%BA%E7%A1%80)|
 |:---|---|---:|
