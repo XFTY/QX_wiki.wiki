@@ -18,3 +18,9 @@
 2.打开应用并登录你的正版Minecraft账户。  
 
 3.正版Minecraft的购买与获取成功完成，尽情的享受吧！  
+
+
+上一页：获取Minecraft  
+下一页：游玩Minecraft
+|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/%E8%8E%B7%E5%8F%96Minecraft)|Minecraft基础|[下一页->]()|
+|---|---|---|
