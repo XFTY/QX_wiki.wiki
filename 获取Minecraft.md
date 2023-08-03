@@ -5,4 +5,4 @@
 
 ## 您的选择是？
 - [我想购买并获取Minecraft](https://github.com/XFTY/QX_wiki/wiki/%E8%8E%B7%E5%8F%96%E6%AD%A3%E7%89%88Minecraft)
-- [我想免费体验Minecraft]()
+- [我想免费体验Minecraft](https://github.com/XFTY/QX_wiki/wiki/%E5%85%8D%E8%B4%B9%E8%8E%B7%E5%8F%96Minecraft)
