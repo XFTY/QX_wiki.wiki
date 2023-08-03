@@ -21,4 +21,11 @@ Minecraft目前被分为了3个版本：
 `当然，由网易所代理的Minecraft是免费的，但仅限中国大陆地区，通常，国际版和网易版的数据不互通`  
 `QX服务器是国际版离线服务器，因此，您无法使用网易版客户端加入此服务器`
 
-这里仅对Minecraft做简单介绍，如果想要了解更多，请参阅[Minecraft官方wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki)。
+这里仅对Minecraft做简单介绍，如果想要了解更多，请参阅[Minecraft官方wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki)。  
+
+
+
+上一页：已是首页  
+下一页：Minecraft基础  
+|<-上一页|认识Minecraft|下一页->|
+|:---|---|---:|
