@@ -102,5 +102,5 @@ mc里真的会饿死！
 
 上一页：Minecraft基础   
 下一页：Minecraft官方帮助  
-|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/Minecraft%E5%9F%BA%E7%A1%80)|认识Minecraft|[下一页->]()|
+|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/Minecraft%E5%9F%BA%E7%A1%80)|游玩Minecraft|[下一页->]()|
 |:---|---|---:|
