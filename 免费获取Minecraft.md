@@ -94,3 +94,8 @@ Java17
 点击`启动游戏`即可完成对mc的最后配置。  
 恭喜你，成功安装了Minecraft!
 > 这篇文章码了一个下午......
+
+上一页：获取Minecraft  
+下一页：游玩Minecraft
+|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/%E8%8E%B7%E5%8F%96Minecraft)|获取正版Minecraft|[下一页->]()|
+|---|---|---|
