@@ -9,5 +9,5 @@
 
 上一页：认识Minecraft  
 下一页：获取Minecraft  
-|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/%E8%AE%A4%E8%AF%86Minecraft)|Minecraft基础|下一页->|
+|[<-上一页](https://github.com/XFTY/QX_wiki/wiki/%E8%AE%A4%E8%AF%86Minecraft)|Minecraft基础|[下一页->](https://github.com/XFTY/QX_wiki/wiki/%E8%8E%B7%E5%8F%96Minecraft)|
 |---|---|---|
