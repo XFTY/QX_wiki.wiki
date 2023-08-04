@@ -5,4 +5,4 @@
 |:---:|:---:|
 |[Minecraft入门](https://github.com/XFTY/QX_wiki/wiki/%E8%AE%A4%E8%AF%86Minecraft)|讲述Minecraft的基础、获取和如何玩|
 |[QX Server基础]()|讲述服务器教程和如何游玩|
-|[意见反馈]()|对wiki中的错误进行指正|
+|[意见反馈]()|对提供服务提供反馈|
