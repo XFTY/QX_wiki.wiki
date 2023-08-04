@@ -30,27 +30,75 @@
 
 ### Windows用户
 - [下载Java8 (需选择下载类型)](https://www.java.com/zh-CN/download/manual.jsp)
-- [下载Java17 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
+- [下载Java17 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)  
+
+双击安装包，跟着软件提示一步一步走就行了。  
 ### MacOS(OSX)用户
 - [下载Java8 (需选择下载类型并往下扒拉一下网页)](https://www.java.com/zh-CN/download/manual.jsp)
 - [下载Java17 M1及后续版本芯片 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_macos-aarch64_bin.dmg)
-- [下载Java17 Intel芯片 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_macos-x64_bin.dmg)
-### Linux用户
-- Debian及衍生的Linux发行版:  
+- [下载Java17 Intel芯片 (点击直接下载)](https://download.oracle.com/java/17/latest/jdk-17_macos-x64_bin.dmg)  
 
-Java8
+双击安装包，跟着软件提示一步一步走就行了。  
+> MacOS我没用过，不知道这样可不可以，如果有懂点的可以修改一下。  
+### Linux用户
+#### 安装OpenJDK
+- 使用apt安装  
+  Java8
+  ```bash
+      # 在root账户中运行！
+      apt update
+      apt upgrade
+      apt install openjdk-8-jdk-headless
+  ```
+  Java17
+  ```bash
+      # 在root账户中运行！
+      apt update
+      apt upgrade
+      apt install openjdk-17-jdk-headless
+  ```
+
+- 使用rpm安装  
+  1.检查当前系统是否已安装Java  
+  ```bash
+      rpm -qa | grep java
+  ```
+  如果没有输出，代表操作系统没有Java，如果有可先卸载。  
+
+  2.下载.rpm格式的Java安装包  
+
+  Java8  
+  需要您**手动下载安装包**, [前往Java8官方网站](https://www.java.com/en/download/manual.jsp)
+  
+  Java17  
+  [.rpm x64安装包下载](https://download.oracle.com/java/17/archive/jdk-17.0.8_linux-x64_bin.rpm)
+
+  安装Java
+  ```bash
+      rpm -ivh [filename.rpm]
+  ```
+  打开系统配置文件
+  ```bash
+      vi /etc/profile
+  ```
+  按下键盘上的`I`进入`--INSTERT--`模式  
+  在文件末尾添加Java环境变量
+  ```vim
+      JAVA_HOME=[JavaInstallPath]
+      CLASSPATH=.:$JAVA_HOME/lib/tools.jar
+      PATH=$JAVA_HOME/bin:$PATH
+      export JAVA_HOME CLASSPATH PATH
+  ```
+  按下`Esc`键，输入`:wq`，然后按下`Enter`键。  
+  用source命令使/etc/profile配置生效
+  ```bash
+      source /etc/profile
+  ```
+#### 安装JavaFX
+进入[oracle下载页面](https://www.oracle.com/java/technologies/javafxscenebuilder-1x-archive-downloads.html#javafx-scenebuilder-2.0-oth-JPR), 下载JavaFX。  
+安装JavaFX。
 ```bash
-    # 在root账户中运行！
-    apt update
-    apt upgrade
-    apt install openjdk-8-jdk-headless
-```
-Java17
-```bash
-    # 在root账户中运行！
-    apt update
-    apt upgrade
-    apt install openjdk-17-jdk-headless
+    sudo dpkg -i [filename.deb]
 ```
 ### 所有操作系统用户
 > 这里是为了判断Java是否安装好了，如果觉得太麻烦可以不用判断  
